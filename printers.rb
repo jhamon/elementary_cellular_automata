@@ -1,5 +1,4 @@
 require 'chunky_png'
-require 'pry'
 
 class TerminalPrinter
   SYMBOLS = {'0' => ' ', '1' => '█'}
