@@ -11,7 +11,7 @@ class ElementaryAutomata
     @printer.print(@state)
   end
 
-  def run(n=@seed.length)
+  def run(n=@state.length)
     n.times { step }
   end
 
